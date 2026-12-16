@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playground Intermig JavaScript (7 Tasques)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Playground 2: Reptes Intermedis de JavaScript (7 Tasques)</h1>
+        <p>Resol cada tasca combinant els conceptes apresos. Recorda que els <code>id</code> ja estan disponibles com a
+            variables globals a JS.</p>
+    </header>
+
+    <main>
+        <!-- BLOC 1: VALIDACIÓ D'INPUTS, OPERADORS I ESTATS VISUALS -->
+        <h2 class="separador-bloc">Bloc 1: Validació d'inputs, càlculs i classes dinàmiques</h2>
+
+        <!-- TASCA 1 -->
+        <section class="tasca">
+            <h3>1. Calculadora d'IMC amb semàfor visual</h3>
+            <p class="enunciat">Llegeix el pes (kg) i l'alçada (en metres, ex: 1.75). Calcula l'IMC
+                (<code>pes / (alcada * alcada)</code>) i mostra'l a la sortida. <br>Si el resultat és menor de 18.5 o
+                major de 25, activa la classe <code>alerta-activa</code> a la sortida; si està entre 18.5 i 25, treu-la.
+            </p>
+            <div class="controls">
+                <input type="number" id="inT1Pes" placeholder="Pes (kg)" step="0.1">
+                <input type="number" id="inT1Alcada" placeholder="Alçada (m, ex: 1.75)" step="0.01">
+                <button id="btnT1">Calcular IMC</button>
+            </div>
+            <div class="sortida" id="outT1">Introdueix les dades...</div>
+        </section>
+
+        <!-- TASCA 2 -->
+        <section class="tasca">
+            <h3>2. Control d'aforament d'un local (Màxim 5 persones)</h3>
+            <p class="enunciat">Mantingues un comptador (<code>let...</code>). El botó "+1" suma gent només si no
+                s'arriba a 5. El botó "-1" resta només si és major que 0. <br>
+                Quan el comptador arribi a 5, mostra "AFORAMENT COMPLET" i activa la classe <code>alerta-activa</code>.
+            </p>
+            <div class="controls">
+                <button id="btnT2Entrar">+1 Persona</button>
+                <button id="btnT2Sortir">-1 Persona</button>
+            </div>
+            <div class="sortida" id="outT2">Persones dins: 0 / 5</div>
+        </section>
+
+        <!-- TASCA 3 -->
+        <section class="tasca">
+            <h3>3. Validador de fortalesa de contrasenya</h3>
+            <p class="enunciat">Comprova la longitud (<code>.length</code>) de la contrasenya introduïda i canvia el
+                fons de la sortida en funció de la seva fortalesa:
+            <ul>
+                <li>menys de 6 caràcters =
+                    "Dèbil" (fons vermell <code>#fee2e2</code>)</li>
+                <li>entre 6 i 10 = "Mitjana" (fons groc <code>#fef08a</code>)</li>
+                <li>més de 10 = "Forta" (fons verd <code>#dcfce7</code>)</li>
+            </ul>
+            </p>
+            <div class="controls">
+                <input type="text" id="inT3Pass" placeholder="Escriu una contrasenya...">
+                <button id="btnT3">Comprovar seguretat</button>
+            </div>
+            <div class="sortida" id="outT3">Esperant contrasenya...</div>
+        </section>
+
+        <!-- TASCA 4 -->
+        <section class="tasca">
+            <h3>4. Calculadora de descompte en botiga</h3>
+            <p class="enunciat">Llegeix l'import de la compra i el codi promocional. Si l'import és superior a 50 €
+                <strong>o</strong> el codi és <code>"PROMO10"</code> (sense importar majúscules), aplica un 10% de
+                descompte. Si es compleixen <strong>totes dues</strong> condicions alhora, aplica un 20%.
+            </p>
+            <div class="controls">
+                <input type="number" id="inT4Preu" placeholder="Import compra (€)">
+                <input type="text" id="inT4Codi" placeholder="Codi (ex: PROMO10)">
+                <button id="btnT4">Calcular preu final</button>
+            </div>
+            <div class="sortida" id="outT4"></div>
+        </section>
+
+
+        <!-- BLOC 2: BUCLES COMBINATS AMB CONDICIONALS I ACUMULADORS -->
+        <h2 class="separador-bloc">Bloc 2: Bucles amb lògica condicional i acumuladors</h2>
+
+        <!-- TASCA 5 -->
+        <section class="tasca">
+            <h3>5. Suma només dels números parells fins a N</h3>
+            <p class="enunciat">Llegeix un número N. Fes un bucle de l'1 fins a N, comprova quins són parells
+                (<code>i % 2 == 0</code>), suma'ls en una variable acumuladora i mostra el resultat total al DOM.</p>
+            <p><i>Per exemple, per N=8, la suma dels parells entre 8 a 0 és 20</i></p>
+            <div class="controls">
+                <input type="number" id="inT5Max" placeholder="Número màxim (ex: 10)">
+                <button id="btnT5">Sumar parells</button>
+            </div>
+            <div class="sortida" id="outT5"></div>
+        </section>
+
+        <!-- TASCA 6 -->
+        <section class="tasca">
+            <h3>6. Taula de multiplicar amb destacat</h3>
+            <p class="enunciat">Demana un número i genera la seva taula de multiplicar de l'1 al 10 dins la caixa de
+                sortida (pots fer servir <code>innerHTML</code> i <code>&lt;br&gt;</code>).<br> Si el resultat és
+                múltiple
+                de 5 (<code>res % 5 === 0</code>), afegeix "⭐" al costat.</p>
+            <div class="controls">
+                <input type="number" id="inT6Num" placeholder="Número (ex: 3)">
+                <button id="btnT6">Generar taula</button>
+            </div>
+            <div class="sortida" id="outT6"></div>
+        </section>
+
+
+        <!-- BLOC 3: ESTATS EN MEMÒRIA I JOCS DE LÒGICA -->
+        <h2 class="separador-bloc">Bloc 3: Variables d'estat i jocs de lògica</h2>
+
+        <!-- TASCA 7 -->
+        <section class="tasca">
+            <h3>7. Endevina el número secret (1-10) amb límit de 3 intents</h3>
+            <p class="enunciat">Genera un número secret fix (constant) L'usuari té 3 intents per encertar-lo. <br>Per
+                cada
+                intent, el joc indica si el número secret és més alt o més baix que el que ha proporcionat l'usuari.
+                <br> Si
+                encerta o esgota els 3 intents, desactiva el botó (<code>btnT7.disabled = true</code>).</p>
+            <div class="controls">
+                <input type="number" id="inT7Intent" placeholder="Número de l'1 al 10" min="1" max="10">
+                <button id="btnT7">Provar sort (3 intents)</button>
+            </div>
+            <div class="sortida" id="outT7">Tens 3 intents per endevinar-lo.</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

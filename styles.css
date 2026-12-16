@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #1e293b;
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    color: #0f172a;
+}
+
+.separador-bloc {
+    margin-top: 35px;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    background-color: #e2e8f0;
+    color: #0f172a;
+    border-radius: 4px;
+    font-size: 1.15rem;
+}
+
+.tasca {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #2563eb;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+}
+
+.tasca h3 {
+    margin-top: 0;
+    margin-bottom: 6px;
+    font-size: 1.05rem;
+    color: #1e3a8a;
+}
+
+.enunciat {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.45;
+}
+
+.enunciat code {
+    background-color: #f1f5f9;
+    padding: 2px 5px;
+    border-radius: 3px;
+    color: #0f172a;
+    font-size: 0.85rem;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+input {
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    flex: 1;
+    min-width: 150px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.sortida {
+    background-color: #f8fafc;
+    border: 1px dashed #94a3b8;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.95rem;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    line-height: 1.5;
+}
+
+.alerta-activa {
+    background-color: #fee2e2;
+    border-color: #ef4444;
+    color: #991b1b;
+    font-weight: bold;
+}
+
+.alerta-giorgi{
+    background-color: blue;
+}
